@@ -65,28 +65,37 @@
   <h2>2. Armazenamento Local</h2>
   <ul>
     <li>Seus perfis de jogo e posições dos gatilhos ficam salvos apenas localmente no dispositivo (<code>SharedPreferences</code>).</li>
+    <li>O contador local de cota gratuita semanal e o estado de desbloqueio ficam armazenados apenas no dispositivo.</li>
     <li>A chave RSA/X.509 usada para comunicação ADB local (<code>127.0.0.1</code>) é gerada e mantida exclusivamente na memória privada do aplicativo.</li>
   </ul>
 
-  <h2>3. Permissões Utilizadas</h2>
+  <h2>3. Compras no Aplicativo (Google Play Billing)</h2>
+  <ul>
+    <li>O desbloqueio opcional <strong>FoldTriggers Pro Vitalício</strong> (compra única) é processado integralmente pelo <strong>Google Play Billing</strong>.</li>
+    <li>A Quantum Lume não coleta, acessa nem armazena dados de pagamento, cartão de crédito, endereço ou informações bancárias.</li>
+  </ul>
+
+  <h2>4. Permissões Utilizadas</h2>
   <ul>
     <li><code>SYSTEM_ALERT_WINDOW</code>: exibir os alvos configuráveis na tela interna e a área de gatilhos na tela traseira.</li>
     <li><code>FOREGROUND_SERVICE_SPECIAL_USE</code>: manter os gatilhos ativos enquanto você joga com notificação persistente visível.</li>
     <li><code>POST_NOTIFICATIONS</code>: exibir o controle do serviço ativo e o alerta de segurança para reativar proteções após o uso.</li>
     <li><code>VIBRATE</code>: resposta tátil opcional ao pressionar os gatilhos.</li>
-    <li><code>INTERNET</code>: comunicação estritamente local (<code>127.0.0.1</code>) com o motor de toque e pareamento ADB local; nenhum dado é enviado para servidores externos.</li>
+    <li><code>INTERNET</code>: comunicação estritamente local (<code>127.0.0.1</code>) com o motor de toque e pareamento ADB local (nenhum dado é enviado para servidores da Quantum Lume); a única comunicação externa ocorre pela biblioteca oficial Google Play Billing com o Google Play para compras opcionais.</li>
+    <li><code>com.android.vending.BILLING</code> e <code>ACCESS_NETWORK_STATE</code>: adicionadas pela biblioteca oficial Google Play Billing para consultar, processar e restaurar o desbloqueio opcional Pro diretamente pelo Google Play.</li>
   </ul>
 
-  <h2>4. Contato</h2>
-  <p>Em caso de dúvidas sobre esta Política de Privacidade, entre em contato com a <strong>Quantum Lume</strong> pelo e-mail: <strong>felipe11nipe@gmail.com</strong>.</p>
+  <h2>5. Contato</h2>
+  <p>Em caso de dúvidas sobre esta Política de Privacidade, entre em contato com a <strong>Quantum Lume</strong> pelo e-mail: <strong>quantumlumecontact@gmail.com</strong>.</p>
 
   <hr />
 
   <h1>Privacy Policy — FoldTriggers (English)</h1>
   <p class="meta">Developer: <strong>Quantum Lume</strong> • Package: <code>com.quantumlume.foldtriggers</code></p>
-  <p><strong>FoldTriggers</strong> operates 100% locally on your device. We do not collect, store, sell, or share any personal data, analytics, or crash telemetry. Game profiles and local ADB pairing keys remain strictly on your device.</p>
-  <p>The <code>INTERNET</code> permission is used exclusively for local loopback communication (<code>127.0.0.1</code>) with the local touch engine; no external network requests are made.</p>
-  <p>Contact: <strong>felipe11nipe@gmail.com</strong></p>
+  <p><strong>FoldTriggers</strong> operates 100% locally on your device. We do not collect, store, sell, or share any personal data, analytics, or crash telemetry. Game profiles, local weekly quota counters, and local ADB pairing keys remain strictly on your device.</p>
+  <p>Optional in-app purchases (<strong>FoldTriggers Pro</strong> one-time unlock) are processed exclusively by <strong>Google Play Billing</strong>; Quantum Lume never collects, accesses, or stores any payment or financial information.</p>
+  <p>The <code>INTERNET</code> permission is used by app code exclusively for local loopback communication (<code>127.0.0.1</code>) with the local touch engine, with no Quantum Lume servers. The only external network communication is performed by the official <strong>Google Play Billing</strong> library (<code>com.android.vending.BILLING</code> / <code>ACCESS_NETWORK_STATE</code>) to process and restore the optional Pro unlock directly through Google Play.</p>
+  <p>Contact: <strong>quantumlumecontact@gmail.com</strong></p>
 </main>
 </body>
 </html>
